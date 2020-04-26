@@ -2,7 +2,7 @@ Welcome to the thc-hydra-windows wiki!
 
 * How to compile on Cygwin without `xhydra`
 ```
-./configure --debug --disable-xhydra --prefix=$PWD/build
+$ ./configure --debug --disable-xhydra --prefix=$PWD/build
 ```
 * How to make a portable version once it is compiled on Cygwin : 
 ```
