@@ -8,4 +8,4 @@ $ ./configure --debug --disable-xhydra --prefix=$PWD/build
 ```
 $ ldd hydra.exe | grep -iv WINDOWS | cut -d '>' -f 2 | cut -d ' ' -f 2-|sed -r 's/(.*)\s[(].*/\1/g'| xargs -n1 -I {} sh -c 'cp "{}" .'
 ```
-* How to compile with Oracle support on Cygwin => https://github.com/vanhauser-thc/thc-hydra/issues/520
+* How to compile with Oracle support on Cygwin => https://github.com/vanhauser-thc/thc-hydra/issues/520 (archived [here](https://archive.fo/IgMyZ))
