@@ -16,7 +16,7 @@ $ ldd hydra.exe | grep -iv WINDOWS | cut -d '>' -f 2 | cut -d ' ' -f 2-|sed -r '
 ```
 $ pacman -S -s make gcc mingw-w64-x86_64-libssh openssl-devel libgcrypt-devel libidn-devel libpcre pcre-devel mingw-w64-x86_64-postgresql subversion apr-devel apr-util-devel mingw-w64-x86_64-firebird2-git mingw-w64-x86_64-libmariadbclient
 ```
-Note that unlike Cygwin, there is currently no `freerdp` package for MSYS, hence `rdp` will not be supported in the build.  
+Note that unlike Cygwin, there is currently no `freerdp` package for MSYS2, hence `rdp` will not be supported in the build.  
 
 2. How to compile on MSYS2 without `xhydra` : https://github.com/vanhauser-thc/thc-hydra/issues/552
 3. How to make a portable version once it is compiled on MSYS2: 
